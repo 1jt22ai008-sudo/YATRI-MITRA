@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "318700805714",
+    "project_id": "yatrimitranew",
+    "storage_bucket": "yatrimitranew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318700805714:android:c2ea9b1ef53c4e14f0c98b",
+        "android_client_info": {
+          "package_name": "com.yatrimitra.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "318700805714-53badftkg2sfjn8eds11uk9sqc43s1os.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc73WcbZEzcDSF4NvDHnACacRDHKatxQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "318700805714-53badftkg2sfjn8eds11uk9sqc43s1os.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
